@@ -1,0 +1,2695 @@
+[
+  {
+    "item_id": "item_001",
+    "restaurant_id": "rest_123",
+    "name": "Masala Dosa",
+    "description": "Crispy rice crepe filled with spiced potato masala, served with sambar and coconut chutney",
+    "category": "South Indian",
+    "cuisine": "South Indian",
+    "price_inr": 80,
+    "prep_time_minutes": 12,
+    "calories": 320,
+    "allergens": [
+      "gluten"
+    ],
+    "dietary_tags": [
+      "veg",
+      "vegan"
+    ],
+    "taste_profile": [
+      "crispy",
+      "savory",
+      "tangy"
+    ],
+    "ingredients": [
+      "rice batter",
+      "urad dal",
+      "potato",
+      "onion",
+      "mustard seeds",
+      "curry leaves",
+      "turmeric",
+      "coconut chutney",
+      "sambar"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 3,
+    "image_url": "https://example.com/images/masala-dosa.jpg"
+  },
+  {
+    "item_id": "item_002",
+    "restaurant_id": "rest_123",
+    "name": "Plain Dosa",
+    "description": "Classic thin crispy dosa served with sambar and two chutneys",
+    "category": "South Indian",
+    "cuisine": "South Indian",
+    "price_inr": 60,
+    "prep_time_minutes": 10,
+    "calories": 250,
+    "allergens": [
+      "gluten"
+    ],
+    "dietary_tags": [
+      "veg",
+      "vegan"
+    ],
+    "taste_profile": [
+      "crispy",
+      "savory"
+    ],
+    "ingredients": [
+      "rice batter",
+      "urad dal",
+      "oil"
+    ],
+    "spice_level": 0,
+    "available": true,
+    "popular_rank": 8,
+    "image_url": "https://example.com/images/plain-dosa.jpg"
+  },
+  {
+    "item_id": "item_003",
+    "restaurant_id": "rest_123",
+    "name": "Rava Dosa",
+    "description": "Instant semolina dosa with onions, green chilli and coriander, thin and lacy",
+    "category": "South Indian",
+    "cuisine": "South Indian",
+    "price_inr": 90,
+    "prep_time_minutes": 12,
+    "calories": 280,
+    "allergens": [
+      "gluten"
+    ],
+    "dietary_tags": [
+      "veg"
+    ],
+    "taste_profile": [
+      "crispy",
+      "savory",
+      "spicy"
+    ],
+    "ingredients": [
+      "semolina",
+      "rice flour",
+      "onion",
+      "green chilli",
+      "coriander",
+      "cumin"
+    ],
+    "spice_level": 2,
+    "available": true,
+    "popular_rank": 6,
+    "image_url": "https://example.com/images/rava-dosa.jpg"
+  },
+  {
+    "item_id": "item_004",
+    "restaurant_id": "rest_123",
+    "name": "Idli Sambar",
+    "description": "Soft steamed rice cakes served with piping hot sambar and chutneys, 4 pieces",
+    "category": "South Indian",
+    "cuisine": "South Indian",
+    "price_inr": 60,
+    "prep_time_minutes": 15,
+    "calories": 200,
+    "allergens": [],
+    "dietary_tags": [
+      "veg",
+      "vegan",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "soft",
+      "savory",
+      "tangy"
+    ],
+    "ingredients": [
+      "idli rice",
+      "urad dal",
+      "sambar",
+      "coconut chutney",
+      "tomato chutney"
+    ],
+    "spice_level": 0,
+    "available": true,
+    "popular_rank": 4,
+    "image_url": "https://example.com/images/idli-sambar.jpg"
+  },
+  {
+    "item_id": "item_005",
+    "restaurant_id": "rest_123",
+    "name": "Medu Vada",
+    "description": "Crispy fried lentil donuts served with sambar and coconut chutney, 2 pieces",
+    "category": "South Indian",
+    "cuisine": "South Indian",
+    "price_inr": 70,
+    "prep_time_minutes": 10,
+    "calories": 310,
+    "allergens": [],
+    "dietary_tags": [
+      "veg",
+      "vegan",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "crispy",
+      "savory",
+      "spicy"
+    ],
+    "ingredients": [
+      "urad dal",
+      "onion",
+      "green chilli",
+      "curry leaves",
+      "ginger",
+      "pepper"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 7,
+    "image_url": "https://example.com/images/medu-vada.jpg"
+  },
+  {
+    "item_id": "item_006",
+    "restaurant_id": "rest_123",
+    "name": "Uttapam",
+    "description": "Thick soft pancake topped with onions, tomatoes, green chillies and coriander",
+    "category": "South Indian",
+    "cuisine": "South Indian",
+    "price_inr": 90,
+    "prep_time_minutes": 15,
+    "calories": 340,
+    "allergens": [
+      "gluten"
+    ],
+    "dietary_tags": [
+      "veg"
+    ],
+    "taste_profile": [
+      "soft",
+      "savory",
+      "spicy"
+    ],
+    "ingredients": [
+      "rice batter",
+      "urad dal",
+      "onion",
+      "tomato",
+      "green chilli",
+      "coriander"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 10,
+    "image_url": "https://example.com/images/uttapam.jpg"
+  },
+  {
+    "item_id": "item_007",
+    "restaurant_id": "rest_123",
+    "name": "Pongal",
+    "description": "Comforting rice and lentil porridge tempered with ghee, cashews, pepper and cumin",
+    "category": "South Indian",
+    "cuisine": "South Indian",
+    "price_inr": 70,
+    "prep_time_minutes": 15,
+    "calories": 370,
+    "allergens": [
+      "nuts"
+    ],
+    "dietary_tags": [
+      "veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "soft",
+      "savory",
+      "buttery"
+    ],
+    "ingredients": [
+      "rice",
+      "moong dal",
+      "ghee",
+      "pepper",
+      "cumin",
+      "cashews",
+      "curry leaves",
+      "ginger"
+    ],
+    "spice_level": 0,
+    "available": true,
+    "popular_rank": 12,
+    "image_url": "https://example.com/images/pongal.jpg"
+  },
+  {
+    "item_id": "item_008",
+    "restaurant_id": "rest_123",
+    "name": "Filter Coffee",
+    "description": "South Indian decoction coffee with chicory, served hot in a traditional davara tumbler",
+    "category": "Beverages",
+    "cuisine": "South Indian",
+    "price_inr": 40,
+    "prep_time_minutes": 5,
+    "calories": 80,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "bitter",
+      "sweet",
+      "aromatic"
+    ],
+    "ingredients": [
+      "coffee decoction",
+      "chicory",
+      "full cream milk",
+      "sugar"
+    ],
+    "spice_level": 0,
+    "available": true,
+    "popular_rank": 2,
+    "image_url": "https://example.com/images/filter-coffee.jpg"
+  },
+  {
+    "item_id": "item_009",
+    "restaurant_id": "rest_123",
+    "name": "Chicken Chettinad",
+    "description": "Bold and fiery Chettinad chicken curry with freshly ground spices and kalpasi",
+    "category": "South Indian",
+    "cuisine": "South Indian",
+    "price_inr": 280,
+    "prep_time_minutes": 25,
+    "calories": 520,
+    "allergens": [],
+    "dietary_tags": [
+      "non-veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "very spicy",
+      "savory",
+      "aromatic"
+    ],
+    "ingredients": [
+      "chicken",
+      "onion",
+      "tomato",
+      "chettinad masala",
+      "coconut",
+      "kalpasi",
+      "curry leaves"
+    ],
+    "spice_level": 4,
+    "available": true,
+    "popular_rank": 5,
+    "image_url": "https://example.com/images/chicken-chettinad.jpg"
+  },
+  {
+    "item_id": "item_010",
+    "restaurant_id": "rest_123",
+    "name": "Paneer Butter Masala",
+    "description": "Cottage cheese cubes in rich, creamy tomato-butter gravy with aromatic spices",
+    "category": "North Indian",
+    "cuisine": "North Indian",
+    "price_inr": 220,
+    "prep_time_minutes": 20,
+    "calories": 480,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "veg",
+      "jain_available"
+    ],
+    "taste_profile": [
+      "creamy",
+      "savory",
+      "mild"
+    ],
+    "ingredients": [
+      "paneer",
+      "tomato",
+      "butter",
+      "cream",
+      "cashews",
+      "onion",
+      "ginger garlic paste",
+      "kashmiri chilli"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 1,
+    "image_url": "https://example.com/images/paneer-butter-masala.jpg"
+  },
+  {
+    "item_id": "item_011",
+    "restaurant_id": "rest_123",
+    "name": "Dal Makhani",
+    "description": "Black lentils slow-cooked overnight with butter and cream, smoky and indulgent",
+    "category": "North Indian",
+    "cuisine": "North Indian",
+    "price_inr": 180,
+    "prep_time_minutes": 30,
+    "calories": 420,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "creamy",
+      "savory",
+      "smoky"
+    ],
+    "ingredients": [
+      "black urad dal",
+      "rajma",
+      "butter",
+      "cream",
+      "tomato",
+      "ginger garlic",
+      "spices"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 4,
+    "image_url": "https://example.com/images/dal-makhani.jpg"
+  },
+  {
+    "item_id": "item_012",
+    "restaurant_id": "rest_123",
+    "name": "Chole Bhature",
+    "description": "Spiced chickpea curry with fluffy deep-fried bread, a Punjabi breakfast favourite",
+    "category": "North Indian",
+    "cuisine": "North Indian",
+    "price_inr": 160,
+    "prep_time_minutes": 20,
+    "calories": 650,
+    "allergens": [
+      "gluten"
+    ],
+    "dietary_tags": [
+      "veg"
+    ],
+    "taste_profile": [
+      "spicy",
+      "tangy",
+      "savory"
+    ],
+    "ingredients": [
+      "chickpeas",
+      "maida",
+      "onion",
+      "tomato",
+      "chole masala",
+      "pomegranate powder",
+      "ginger"
+    ],
+    "spice_level": 2,
+    "available": true,
+    "popular_rank": 3,
+    "image_url": "https://example.com/images/chole-bhature.jpg"
+  },
+  {
+    "item_id": "item_013",
+    "restaurant_id": "rest_123",
+    "name": "Rajma Chawal",
+    "description": "Red kidney beans in thick onion-tomato gravy served with steamed rice",
+    "category": "North Indian",
+    "cuisine": "North Indian",
+    "price_inr": 150,
+    "prep_time_minutes": 25,
+    "calories": 490,
+    "allergens": [],
+    "dietary_tags": [
+      "veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "savory",
+      "tangy",
+      "spicy"
+    ],
+    "ingredients": [
+      "rajma",
+      "rice",
+      "onion",
+      "tomato",
+      "ginger garlic",
+      "rajma masala",
+      "bay leaf"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 9,
+    "image_url": "https://example.com/images/rajma-chawal.jpg"
+  },
+  {
+    "item_id": "item_014",
+    "restaurant_id": "rest_123",
+    "name": "Aloo Paratha",
+    "description": "Whole wheat flatbread stuffed with spiced mashed potato, served with butter and pickle",
+    "category": "Breads",
+    "cuisine": "North Indian",
+    "price_inr": 80,
+    "prep_time_minutes": 15,
+    "calories": 340,
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "dietary_tags": [
+      "veg"
+    ],
+    "taste_profile": [
+      "savory",
+      "spicy",
+      "buttery"
+    ],
+    "ingredients": [
+      "whole wheat flour",
+      "potato",
+      "onion",
+      "green chilli",
+      "coriander",
+      "ajwain",
+      "butter",
+      "pickle"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 6,
+    "image_url": "https://example.com/images/aloo-paratha.jpg"
+  },
+  {
+    "item_id": "item_015",
+    "restaurant_id": "rest_123",
+    "name": "Butter Chicken",
+    "description": "Tender tandoori chicken in silky tomato-butter gravy, mild and rich",
+    "category": "North Indian",
+    "cuisine": "North Indian",
+    "price_inr": 280,
+    "prep_time_minutes": 20,
+    "calories": 540,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "non-veg"
+    ],
+    "taste_profile": [
+      "creamy",
+      "mild",
+      "savory"
+    ],
+    "ingredients": [
+      "chicken",
+      "tomato puree",
+      "butter",
+      "cream",
+      "kashmiri chilli",
+      "fenugreek leaves",
+      "ginger garlic"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 2,
+    "image_url": "https://example.com/images/butter-chicken.jpg"
+  },
+  {
+    "item_id": "item_016",
+    "restaurant_id": "rest_123",
+    "name": "Palak Paneer",
+    "description": "Fresh cottage cheese in smooth spinach gravy with mild spices",
+    "category": "North Indian",
+    "cuisine": "North Indian",
+    "price_inr": 200,
+    "prep_time_minutes": 18,
+    "calories": 380,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "savory",
+      "mild",
+      "creamy"
+    ],
+    "ingredients": [
+      "paneer",
+      "spinach",
+      "onion",
+      "tomato",
+      "cream",
+      "garam masala",
+      "ginger garlic"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 8,
+    "image_url": "https://example.com/images/palak-paneer.jpg"
+  },
+  {
+    "item_id": "item_017",
+    "restaurant_id": "rest_123",
+    "name": "Dal Tadka",
+    "description": "Yellow lentils tempered with ghee, cumin, garlic and dried red chillies",
+    "category": "North Indian",
+    "cuisine": "North Indian",
+    "price_inr": 130,
+    "prep_time_minutes": 15,
+    "calories": 310,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "savory",
+      "smoky",
+      "spicy"
+    ],
+    "ingredients": [
+      "toor dal",
+      "ghee",
+      "cumin",
+      "garlic",
+      "dried red chilli",
+      "tomato",
+      "turmeric"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 11,
+    "image_url": "https://example.com/images/dal-tadka.jpg"
+  },
+  {
+    "item_id": "item_018",
+    "restaurant_id": "rest_123",
+    "name": "Shahi Paneer",
+    "description": "Royal Mughlai paneer in rich cream, saffron and nut-based gravy",
+    "category": "North Indian",
+    "cuisine": "North Indian",
+    "price_inr": 260,
+    "prep_time_minutes": 20,
+    "calories": 560,
+    "allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "dietary_tags": [
+      "veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "creamy",
+      "sweet",
+      "savory",
+      "aromatic"
+    ],
+    "ingredients": [
+      "paneer",
+      "cream",
+      "cashews",
+      "saffron",
+      "onion",
+      "cardamom",
+      "rose water"
+    ],
+    "spice_level": 0,
+    "available": true,
+    "popular_rank": 13,
+    "image_url": "https://example.com/images/shahi-paneer.jpg"
+  },
+  {
+    "item_id": "item_019",
+    "restaurant_id": "rest_123",
+    "name": "Baingan Bharta",
+    "description": "Charcoal-roasted eggplant mashed and cooked with onions, tomatoes and spices",
+    "category": "North Indian",
+    "cuisine": "North Indian",
+    "price_inr": 140,
+    "prep_time_minutes": 20,
+    "calories": 220,
+    "allergens": [],
+    "dietary_tags": [
+      "veg",
+      "vegan",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "smoky",
+      "savory",
+      "spicy"
+    ],
+    "ingredients": [
+      "eggplant",
+      "onion",
+      "tomato",
+      "green chilli",
+      "garlic",
+      "coriander",
+      "mustard oil"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 14,
+    "image_url": "https://example.com/images/baingan-bharta.jpg"
+  },
+  {
+    "item_id": "item_020",
+    "restaurant_id": "rest_123",
+    "name": "Rogan Josh",
+    "description": "Kashmiri slow-cooked lamb in bold aromatic red gravy with whole spices",
+    "category": "North Indian",
+    "cuisine": "North Indian",
+    "price_inr": 320,
+    "prep_time_minutes": 40,
+    "calories": 580,
+    "allergens": [],
+    "dietary_tags": [
+      "non-veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "spicy",
+      "aromatic",
+      "savory"
+    ],
+    "ingredients": [
+      "mutton",
+      "kashmiri chilli",
+      "yogurt",
+      "onion",
+      "whole spices",
+      "fennel powder",
+      "dry ginger"
+    ],
+    "spice_level": 3,
+    "available": true,
+    "popular_rank": 7,
+    "image_url": "https://example.com/images/rogan-josh.jpg"
+  },
+  {
+    "item_id": "item_021",
+    "restaurant_id": "rest_123",
+    "name": "Pani Puri",
+    "description": "Crispy semolina puris filled with spiced potato and tangy tamarind-mint water, 6 pieces",
+    "category": "Street Food",
+    "cuisine": "Indian Street Food",
+    "price_inr": 50,
+    "prep_time_minutes": 5,
+    "calories": 180,
+    "allergens": [
+      "gluten"
+    ],
+    "dietary_tags": [
+      "veg",
+      "vegan"
+    ],
+    "taste_profile": [
+      "tangy",
+      "spicy",
+      "crunchy"
+    ],
+    "ingredients": [
+      "semolina puris",
+      "potato",
+      "chickpeas",
+      "tamarind water",
+      "mint water",
+      "black salt",
+      "cumin"
+    ],
+    "spice_level": 3,
+    "available": true,
+    "popular_rank": 5,
+    "image_url": "https://example.com/images/pani-puri.jpg"
+  },
+  {
+    "item_id": "item_022",
+    "restaurant_id": "rest_123",
+    "name": "Pav Bhaji",
+    "description": "Spiced vegetable mash cooked on tawa with butter, served with soft toasted pav buns",
+    "category": "Street Food",
+    "cuisine": "Indian Street Food",
+    "price_inr": 100,
+    "prep_time_minutes": 15,
+    "calories": 420,
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "dietary_tags": [
+      "veg"
+    ],
+    "taste_profile": [
+      "spicy",
+      "savory",
+      "buttery"
+    ],
+    "ingredients": [
+      "mixed vegetables",
+      "pav bhaji masala",
+      "butter",
+      "pav",
+      "onion",
+      "lemon",
+      "coriander"
+    ],
+    "spice_level": 2,
+    "available": true,
+    "popular_rank": 2,
+    "image_url": "https://example.com/images/pav-bhaji.jpg"
+  },
+  {
+    "item_id": "item_023",
+    "restaurant_id": "rest_123",
+    "name": "Vada Pav",
+    "description": "Mumbai's favourite street burger with spiced potato vada in a pav with three chutneys",
+    "category": "Street Food",
+    "cuisine": "Indian Street Food",
+    "price_inr": 30,
+    "prep_time_minutes": 8,
+    "calories": 290,
+    "allergens": [
+      "gluten"
+    ],
+    "dietary_tags": [
+      "veg",
+      "vegan"
+    ],
+    "taste_profile": [
+      "spicy",
+      "savory",
+      "crispy"
+    ],
+    "ingredients": [
+      "potato",
+      "besan",
+      "pav",
+      "green chutney",
+      "dry garlic chutney",
+      "tamarind chutney"
+    ],
+    "spice_level": 2,
+    "available": true,
+    "popular_rank": 1,
+    "image_url": "https://example.com/images/vada-pav.jpg"
+  },
+  {
+    "item_id": "item_024",
+    "restaurant_id": "rest_123",
+    "name": "Samosa",
+    "description": "Crispy fried pastry filled with spiced potatoes and peas, 2 pieces with chutney",
+    "category": "Street Food",
+    "cuisine": "Indian Street Food",
+    "price_inr": 40,
+    "prep_time_minutes": 10,
+    "calories": 260,
+    "allergens": [
+      "gluten"
+    ],
+    "dietary_tags": [
+      "veg",
+      "vegan"
+    ],
+    "taste_profile": [
+      "crispy",
+      "spicy",
+      "savory"
+    ],
+    "ingredients": [
+      "maida",
+      "potato",
+      "peas",
+      "cumin",
+      "coriander",
+      "green chilli",
+      "garam masala"
+    ],
+    "spice_level": 2,
+    "available": true,
+    "popular_rank": 4,
+    "image_url": "https://example.com/images/samosa.jpg"
+  },
+  {
+    "item_id": "item_025",
+    "restaurant_id": "rest_123",
+    "name": "Bhel Puri",
+    "description": "Light puffed rice snack tossed with chutneys, onions, tomatoes and sev",
+    "category": "Street Food",
+    "cuisine": "Indian Street Food",
+    "price_inr": 60,
+    "prep_time_minutes": 5,
+    "calories": 210,
+    "allergens": [
+      "gluten"
+    ],
+    "dietary_tags": [
+      "veg",
+      "vegan"
+    ],
+    "taste_profile": [
+      "tangy",
+      "crunchy",
+      "chatpata"
+    ],
+    "ingredients": [
+      "puffed rice",
+      "sev",
+      "onion",
+      "tomato",
+      "tamarind chutney",
+      "green chutney",
+      "chaat masala"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 6,
+    "image_url": "https://example.com/images/bhel-puri.jpg"
+  },
+  {
+    "item_id": "item_026",
+    "restaurant_id": "rest_123",
+    "name": "Papdi Chaat",
+    "description": "Crispy papdi wafers layered with yogurt, chutneys, potato, chickpeas and sev",
+    "category": "Street Food",
+    "cuisine": "Indian Street Food",
+    "price_inr": 90,
+    "prep_time_minutes": 8,
+    "calories": 350,
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "dietary_tags": [
+      "veg"
+    ],
+    "taste_profile": [
+      "tangy",
+      "sweet",
+      "spicy",
+      "crunchy"
+    ],
+    "ingredients": [
+      "papdi",
+      "yogurt",
+      "tamarind chutney",
+      "green chutney",
+      "potato",
+      "chickpeas",
+      "sev",
+      "chaat masala"
+    ],
+    "spice_level": 2,
+    "available": true,
+    "popular_rank": 8,
+    "image_url": "https://example.com/images/papdi-chaat.jpg"
+  },
+  {
+    "item_id": "item_027",
+    "restaurant_id": "rest_123",
+    "name": "Kathi Roll",
+    "description": "Paratha roll stuffed with paneer tikka, onions and green chutney",
+    "category": "Street Food",
+    "cuisine": "Indian Street Food",
+    "price_inr": 130,
+    "prep_time_minutes": 12,
+    "calories": 480,
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "dietary_tags": [
+      "veg"
+    ],
+    "taste_profile": [
+      "spicy",
+      "savory",
+      "tangy"
+    ],
+    "ingredients": [
+      "paratha",
+      "paneer tikka",
+      "onion",
+      "green chutney",
+      "chaat masala",
+      "lemon"
+    ],
+    "spice_level": 2,
+    "available": true,
+    "popular_rank": 10,
+    "image_url": "https://example.com/images/kathi-roll.jpg"
+  },
+  {
+    "item_id": "item_028",
+    "restaurant_id": "rest_123",
+    "name": "Momos",
+    "description": "Steamed dumplings filled with spiced vegetables, with fiery chilli dip, 8 pieces",
+    "category": "Street Food",
+    "cuisine": "Indian Street Food",
+    "price_inr": 100,
+    "prep_time_minutes": 15,
+    "calories": 320,
+    "allergens": [
+      "gluten"
+    ],
+    "dietary_tags": [
+      "veg"
+    ],
+    "taste_profile": [
+      "savory",
+      "spicy"
+    ],
+    "ingredients": [
+      "maida",
+      "cabbage",
+      "carrot",
+      "onion",
+      "ginger garlic",
+      "soy sauce",
+      "chilli dip"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 9,
+    "image_url": "https://example.com/images/momos.jpg"
+  },
+  {
+    "item_id": "item_029",
+    "restaurant_id": "rest_123",
+    "name": "Misal Pav",
+    "description": "Maharashtrian sprouted moth bean curry with farsan, onion and lemon served with pav",
+    "category": "Street Food",
+    "cuisine": "Indian Street Food",
+    "price_inr": 100,
+    "prep_time_minutes": 15,
+    "calories": 430,
+    "allergens": [
+      "gluten"
+    ],
+    "dietary_tags": [
+      "veg",
+      "vegan"
+    ],
+    "taste_profile": [
+      "spicy",
+      "tangy",
+      "savory"
+    ],
+    "ingredients": [
+      "moth beans",
+      "kolhapuri masala",
+      "farsan",
+      "onion",
+      "lemon",
+      "pav",
+      "coriander"
+    ],
+    "spice_level": 3,
+    "available": true,
+    "popular_rank": 12,
+    "image_url": "https://example.com/images/misal-pav.jpg"
+  },
+  {
+    "item_id": "item_030",
+    "restaurant_id": "rest_123",
+    "name": "Hyderabadi Chicken Biryani",
+    "description": "Authentic dum biryani with basmati rice, tender chicken and saffron, cooked in a sealed handi",
+    "category": "Biryani & Rice",
+    "cuisine": "Biryani",
+    "price_inr": 280,
+    "prep_time_minutes": 40,
+    "calories": 680,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "non-veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "aromatic",
+      "spicy",
+      "savory"
+    ],
+    "ingredients": [
+      "basmati rice",
+      "chicken",
+      "saffron",
+      "onion",
+      "yogurt",
+      "biryani masala",
+      "mint",
+      "ghee",
+      "rose water"
+    ],
+    "spice_level": 3,
+    "available": true,
+    "popular_rank": 1,
+    "image_url": "https://example.com/images/hyderabadi-chicken-biryani.jpg"
+  },
+  {
+    "item_id": "item_031",
+    "restaurant_id": "rest_123",
+    "name": "Veg Biryani",
+    "description": "Fragrant basmati rice cooked with seasonal vegetables and whole spices",
+    "category": "Biryani & Rice",
+    "cuisine": "Biryani",
+    "price_inr": 180,
+    "prep_time_minutes": 30,
+    "calories": 480,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "aromatic",
+      "savory",
+      "mild"
+    ],
+    "ingredients": [
+      "basmati rice",
+      "mixed vegetables",
+      "saffron",
+      "onion",
+      "yogurt",
+      "biryani masala",
+      "mint",
+      "ghee"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 3,
+    "image_url": "https://example.com/images/veg-biryani.jpg"
+  },
+  {
+    "item_id": "item_032",
+    "restaurant_id": "rest_123",
+    "name": "Mutton Biryani",
+    "description": "Slow-cooked tender mutton with long-grain basmati rice and caramelised onions",
+    "category": "Biryani & Rice",
+    "cuisine": "Biryani",
+    "price_inr": 340,
+    "prep_time_minutes": 50,
+    "calories": 780,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "non-veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "aromatic",
+      "spicy",
+      "savory"
+    ],
+    "ingredients": [
+      "basmati rice",
+      "mutton",
+      "onion",
+      "yogurt",
+      "whole spices",
+      "saffron",
+      "mint",
+      "ghee"
+    ],
+    "spice_level": 3,
+    "available": true,
+    "popular_rank": 2,
+    "image_url": "https://example.com/images/mutton-biryani.jpg"
+  },
+  {
+    "item_id": "item_033",
+    "restaurant_id": "rest_123",
+    "name": "Egg Biryani",
+    "description": "Boiled eggs layered with spiced rice and crispy fried onions",
+    "category": "Biryani & Rice",
+    "cuisine": "Biryani",
+    "price_inr": 160,
+    "prep_time_minutes": 25,
+    "calories": 490,
+    "allergens": [
+      "eggs",
+      "dairy"
+    ],
+    "dietary_tags": [
+      "eggetarian",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "savory",
+      "spicy",
+      "aromatic"
+    ],
+    "ingredients": [
+      "basmati rice",
+      "eggs",
+      "onion",
+      "tomato",
+      "biryani masala",
+      "mint",
+      "ghee"
+    ],
+    "spice_level": 2,
+    "available": true,
+    "popular_rank": 5,
+    "image_url": "https://example.com/images/egg-biryani.jpg"
+  },
+  {
+    "item_id": "item_034",
+    "restaurant_id": "rest_123",
+    "name": "Kolkata Biryani",
+    "description": "Light and fragrant biryani with potato and egg, flavoured with kewra and mace",
+    "category": "Biryani & Rice",
+    "cuisine": "Biryani",
+    "price_inr": 260,
+    "prep_time_minutes": 35,
+    "calories": 610,
+    "allergens": [
+      "eggs",
+      "dairy"
+    ],
+    "dietary_tags": [
+      "non-veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "aromatic",
+      "mild",
+      "savory"
+    ],
+    "ingredients": [
+      "basmati rice",
+      "chicken",
+      "potato",
+      "egg",
+      "kewra",
+      "mace",
+      "onion",
+      "saffron"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 4,
+    "image_url": "https://example.com/images/kolkata-biryani.jpg"
+  },
+  {
+    "item_id": "item_035",
+    "restaurant_id": "rest_123",
+    "name": "Jeera Rice",
+    "description": "Fragrant basmati rice tempered with cumin seeds and ghee",
+    "category": "Biryani & Rice",
+    "cuisine": "North Indian",
+    "price_inr": 100,
+    "prep_time_minutes": 10,
+    "calories": 310,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "savory",
+      "aromatic",
+      "buttery"
+    ],
+    "ingredients": [
+      "basmati rice",
+      "ghee",
+      "cumin seeds",
+      "bay leaf",
+      "salt"
+    ],
+    "spice_level": 0,
+    "available": true,
+    "popular_rank": 7,
+    "image_url": "https://example.com/images/jeera-rice.jpg"
+  },
+  {
+    "item_id": "item_036",
+    "restaurant_id": "rest_123",
+    "name": "Curd Rice",
+    "description": "South Indian comfort dish of soft mashed rice with yogurt, tempered with mustard and curry leaves",
+    "category": "Biryani & Rice",
+    "cuisine": "South Indian",
+    "price_inr": 80,
+    "prep_time_minutes": 10,
+    "calories": 290,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "creamy",
+      "tangy",
+      "mild"
+    ],
+    "ingredients": [
+      "rice",
+      "curd",
+      "milk",
+      "mustard seeds",
+      "curry leaves",
+      "green chilli",
+      "ginger",
+      "pomegranate"
+    ],
+    "spice_level": 0,
+    "available": true,
+    "popular_rank": 9,
+    "image_url": "https://example.com/images/curd-rice.jpg"
+  },
+  {
+    "item_id": "item_037",
+    "restaurant_id": "rest_123",
+    "name": "Chicken Tikka",
+    "description": "Boneless chicken chunks marinated in yogurt and spices, chargrilled in tandoor, 6 pieces",
+    "category": "Tandoor & Kebabs",
+    "cuisine": "North Indian",
+    "price_inr": 260,
+    "prep_time_minutes": 20,
+    "calories": 320,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "non-veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "smoky",
+      "spicy",
+      "savory"
+    ],
+    "ingredients": [
+      "chicken breast",
+      "yogurt",
+      "tikka masala",
+      "ginger garlic paste",
+      "lemon",
+      "kashmiri chilli",
+      "mustard oil"
+    ],
+    "spice_level": 2,
+    "available": true,
+    "popular_rank": 2,
+    "image_url": "https://example.com/images/chicken-tikka.jpg"
+  },
+  {
+    "item_id": "item_038",
+    "restaurant_id": "rest_123",
+    "name": "Seekh Kebab",
+    "description": "Minced mutton mixed with spices and herbs, skewered and grilled in tandoor, 4 pieces",
+    "category": "Tandoor & Kebabs",
+    "cuisine": "North Indian",
+    "price_inr": 280,
+    "prep_time_minutes": 20,
+    "calories": 380,
+    "allergens": [],
+    "dietary_tags": [
+      "non-veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "smoky",
+      "spicy",
+      "savory"
+    ],
+    "ingredients": [
+      "mutton mince",
+      "onion",
+      "green chilli",
+      "coriander",
+      "garam masala",
+      "raw papaya",
+      "charcoal"
+    ],
+    "spice_level": 2,
+    "available": true,
+    "popular_rank": 4,
+    "image_url": "https://example.com/images/seekh-kebab.jpg"
+  },
+  {
+    "item_id": "item_039",
+    "restaurant_id": "rest_123",
+    "name": "Paneer Tikka",
+    "description": "Cottage cheese cubes marinated in tandoori masala, grilled with capsicum and onion",
+    "category": "Tandoor & Kebabs",
+    "cuisine": "North Indian",
+    "price_inr": 220,
+    "prep_time_minutes": 18,
+    "calories": 340,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "smoky",
+      "spicy",
+      "savory"
+    ],
+    "ingredients": [
+      "paneer",
+      "capsicum",
+      "onion",
+      "yogurt",
+      "tikka masala",
+      "ginger garlic",
+      "kashmiri chilli"
+    ],
+    "spice_level": 2,
+    "available": true,
+    "popular_rank": 3,
+    "image_url": "https://example.com/images/paneer-tikka.jpg"
+  },
+  {
+    "item_id": "item_040",
+    "restaurant_id": "rest_123",
+    "name": "Tandoori Chicken",
+    "description": "Half chicken marinated overnight in yogurt and spices, slow-grilled in clay oven",
+    "category": "Tandoor & Kebabs",
+    "cuisine": "North Indian",
+    "price_inr": 360,
+    "prep_time_minutes": 35,
+    "calories": 480,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "non-veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "smoky",
+      "spicy",
+      "savory"
+    ],
+    "ingredients": [
+      "chicken",
+      "yogurt",
+      "tandoori masala",
+      "lemon",
+      "ginger garlic",
+      "kashmiri chilli",
+      "mustard oil"
+    ],
+    "spice_level": 3,
+    "available": true,
+    "popular_rank": 1,
+    "image_url": "https://example.com/images/tandoori-chicken.jpg"
+  },
+  {
+    "item_id": "item_041",
+    "restaurant_id": "rest_123",
+    "name": "Malai Tikka",
+    "description": "Creamy white marinated chicken tikka with mild spices and cream cheese, 6 pieces",
+    "category": "Tandoor & Kebabs",
+    "cuisine": "North Indian",
+    "price_inr": 300,
+    "prep_time_minutes": 18,
+    "calories": 410,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "non-veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "creamy",
+      "mild",
+      "savory"
+    ],
+    "ingredients": [
+      "chicken",
+      "cream cheese",
+      "cream",
+      "ginger garlic",
+      "cardamom",
+      "white pepper",
+      "cashew paste"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 5,
+    "image_url": "https://example.com/images/malai-tikka.jpg"
+  },
+  {
+    "item_id": "item_042",
+    "restaurant_id": "rest_123",
+    "name": "Hara Bhara Kabab",
+    "description": "Shallow-fried patties of spinach, peas and paneer with mint chutney, 4 pieces",
+    "category": "Tandoor & Kebabs",
+    "cuisine": "North Indian",
+    "price_inr": 160,
+    "prep_time_minutes": 15,
+    "calories": 240,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "veg"
+    ],
+    "taste_profile": [
+      "savory",
+      "mild",
+      "crispy"
+    ],
+    "ingredients": [
+      "spinach",
+      "peas",
+      "paneer",
+      "green chilli",
+      "ginger",
+      "breadcrumbs",
+      "mint chutney"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 7,
+    "image_url": "https://example.com/images/hara-bhara-kabab.jpg"
+  },
+  {
+    "item_id": "item_043",
+    "restaurant_id": "rest_123",
+    "name": "Chicken 65",
+    "description": "Deep-fried spicy chicken snack from Chennai, tossed with curry leaves, 6 pieces",
+    "category": "Tandoor & Kebabs",
+    "cuisine": "South Indian",
+    "price_inr": 220,
+    "prep_time_minutes": 15,
+    "calories": 380,
+    "allergens": [
+      "eggs"
+    ],
+    "dietary_tags": [
+      "non-veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "very spicy",
+      "crispy",
+      "savory",
+      "tangy"
+    ],
+    "ingredients": [
+      "chicken",
+      "red chilli",
+      "yogurt",
+      "ginger garlic",
+      "curry leaves",
+      "rice flour",
+      "food colour"
+    ],
+    "spice_level": 4,
+    "available": true,
+    "popular_rank": 6,
+    "image_url": "https://example.com/images/chicken-65.jpg"
+  },
+  {
+    "item_id": "item_044",
+    "restaurant_id": "rest_123",
+    "name": "Hakka Noodles",
+    "description": "Stir-fried noodles with vegetables in Indo-Chinese sauces, a street favourite",
+    "category": "Indo-Chinese",
+    "cuisine": "Indo-Chinese",
+    "price_inr": 140,
+    "prep_time_minutes": 12,
+    "calories": 420,
+    "allergens": [
+      "gluten",
+      "eggs"
+    ],
+    "dietary_tags": [
+      "veg"
+    ],
+    "taste_profile": [
+      "savory",
+      "spicy",
+      "tangy"
+    ],
+    "ingredients": [
+      "hakka noodles",
+      "cabbage",
+      "carrot",
+      "capsicum",
+      "spring onion",
+      "soy sauce",
+      "chilli sauce",
+      "vinegar"
+    ],
+    "spice_level": 2,
+    "available": true,
+    "popular_rank": 3,
+    "image_url": "https://example.com/images/hakka-noodles.jpg"
+  },
+  {
+    "item_id": "item_045",
+    "restaurant_id": "rest_123",
+    "name": "Veg Manchurian",
+    "description": "Crispy vegetable balls in tangy spicy Manchurian gravy",
+    "category": "Indo-Chinese",
+    "cuisine": "Indo-Chinese",
+    "price_inr": 160,
+    "prep_time_minutes": 15,
+    "calories": 380,
+    "allergens": [
+      "gluten",
+      "eggs"
+    ],
+    "dietary_tags": [
+      "veg"
+    ],
+    "taste_profile": [
+      "spicy",
+      "tangy",
+      "savory"
+    ],
+    "ingredients": [
+      "cabbage",
+      "carrot",
+      "beans",
+      "maida",
+      "soy sauce",
+      "chilli sauce",
+      "ginger garlic",
+      "spring onion"
+    ],
+    "spice_level": 2,
+    "available": true,
+    "popular_rank": 5,
+    "image_url": "https://example.com/images/veg-manchurian.jpg"
+  },
+  {
+    "item_id": "item_046",
+    "restaurant_id": "rest_123",
+    "name": "Chilli Chicken",
+    "description": "Crispy chicken tossed in spicy Indo-Chinese sauce with onions and capsicum",
+    "category": "Indo-Chinese",
+    "cuisine": "Indo-Chinese",
+    "price_inr": 220,
+    "prep_time_minutes": 15,
+    "calories": 410,
+    "allergens": [
+      "gluten",
+      "eggs"
+    ],
+    "dietary_tags": [
+      "non-veg"
+    ],
+    "taste_profile": [
+      "very spicy",
+      "savory",
+      "tangy"
+    ],
+    "ingredients": [
+      "chicken",
+      "capsicum",
+      "onion",
+      "soy sauce",
+      "chilli sauce",
+      "ginger garlic",
+      "vinegar",
+      "cornflour"
+    ],
+    "spice_level": 3,
+    "available": true,
+    "popular_rank": 2,
+    "image_url": "https://example.com/images/chilli-chicken.jpg"
+  },
+  {
+    "item_id": "item_047",
+    "restaurant_id": "rest_123",
+    "name": "Schezwan Fried Rice",
+    "description": "Wok-tossed rice with vegetables and fiery schezwan sauce",
+    "category": "Indo-Chinese",
+    "cuisine": "Indo-Chinese",
+    "price_inr": 160,
+    "prep_time_minutes": 12,
+    "calories": 440,
+    "allergens": [
+      "gluten",
+      "eggs"
+    ],
+    "dietary_tags": [
+      "veg"
+    ],
+    "taste_profile": [
+      "very spicy",
+      "savory",
+      "smoky"
+    ],
+    "ingredients": [
+      "rice",
+      "schezwan sauce",
+      "vegetables",
+      "spring onion",
+      "soy sauce",
+      "vinegar",
+      "garlic"
+    ],
+    "spice_level": 3,
+    "available": true,
+    "popular_rank": 4,
+    "image_url": "https://example.com/images/schezwan-fried-rice.jpg"
+  },
+  {
+    "item_id": "item_048",
+    "restaurant_id": "rest_123",
+    "name": "Chicken Fried Rice",
+    "description": "Classic wok-fried rice with eggs, chicken and vegetables in light sauces",
+    "category": "Indo-Chinese",
+    "cuisine": "Indo-Chinese",
+    "price_inr": 180,
+    "prep_time_minutes": 12,
+    "calories": 480,
+    "allergens": [
+      "gluten",
+      "eggs"
+    ],
+    "dietary_tags": [
+      "non-veg"
+    ],
+    "taste_profile": [
+      "savory",
+      "mild",
+      "smoky"
+    ],
+    "ingredients": [
+      "rice",
+      "chicken",
+      "eggs",
+      "carrot",
+      "beans",
+      "spring onion",
+      "soy sauce",
+      "white pepper"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 6,
+    "image_url": "https://example.com/images/chicken-fried-rice.jpg"
+  },
+  {
+    "item_id": "item_049",
+    "restaurant_id": "rest_123",
+    "name": "Honey Chilli Potato",
+    "description": "Crispy potato fingers tossed in sweet and spicy honey chilli sauce with sesame",
+    "category": "Indo-Chinese",
+    "cuisine": "Indo-Chinese",
+    "price_inr": 140,
+    "prep_time_minutes": 12,
+    "calories": 390,
+    "allergens": [
+      "gluten",
+      "eggs"
+    ],
+    "dietary_tags": [
+      "veg"
+    ],
+    "taste_profile": [
+      "sweet",
+      "spicy",
+      "crispy"
+    ],
+    "ingredients": [
+      "potato",
+      "cornflour",
+      "honey",
+      "chilli sauce",
+      "sesame",
+      "spring onion",
+      "garlic"
+    ],
+    "spice_level": 2,
+    "available": true,
+    "popular_rank": 7,
+    "image_url": "https://example.com/images/honey-chilli-potato.jpg"
+  },
+  {
+    "item_id": "item_050",
+    "restaurant_id": "rest_123",
+    "name": "Manchow Soup",
+    "description": "Thick Indo-Chinese soup with vegetables and crispy noodles",
+    "category": "Indo-Chinese",
+    "cuisine": "Indo-Chinese",
+    "price_inr": 100,
+    "prep_time_minutes": 10,
+    "calories": 180,
+    "allergens": [
+      "gluten"
+    ],
+    "dietary_tags": [
+      "veg"
+    ],
+    "taste_profile": [
+      "savory",
+      "spicy",
+      "tangy"
+    ],
+    "ingredients": [
+      "vegetables",
+      "tofu",
+      "noodles",
+      "soy sauce",
+      "chilli sauce",
+      "spring onion",
+      "cornflour"
+    ],
+    "spice_level": 2,
+    "available": true,
+    "popular_rank": 9,
+    "image_url": "https://example.com/images/manchow-soup.jpg"
+  },
+  {
+    "item_id": "item_051",
+    "restaurant_id": "rest_123",
+    "name": "Gulab Jamun",
+    "description": "Soft milk-solid dumplings soaked in rose-saffron sugar syrup, 4 pieces",
+    "category": "Desserts",
+    "cuisine": "Indian Sweets",
+    "price_inr": 80,
+    "prep_time_minutes": 20,
+    "calories": 320,
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "dietary_tags": [
+      "veg"
+    ],
+    "taste_profile": [
+      "sweet",
+      "soft",
+      "aromatic"
+    ],
+    "ingredients": [
+      "khoya",
+      "maida",
+      "sugar syrup",
+      "rose water",
+      "saffron",
+      "cardamom"
+    ],
+    "spice_level": 0,
+    "available": true,
+    "popular_rank": 1,
+    "image_url": "https://example.com/images/gulab-jamun.jpg"
+  },
+  {
+    "item_id": "item_052",
+    "restaurant_id": "rest_123",
+    "name": "Rasmalai",
+    "description": "Soft chenna patties soaked in sweetened saffron-cardamom milk, 3 pieces",
+    "category": "Desserts",
+    "cuisine": "Indian Sweets",
+    "price_inr": 90,
+    "prep_time_minutes": 30,
+    "calories": 280,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "sweet",
+      "creamy",
+      "aromatic"
+    ],
+    "ingredients": [
+      "chenna",
+      "sugar syrup",
+      "milk",
+      "saffron",
+      "cardamom",
+      "pistachios",
+      "rose water"
+    ],
+    "spice_level": 0,
+    "available": true,
+    "popular_rank": 2,
+    "image_url": "https://example.com/images/rasmalai.jpg"
+  },
+  {
+    "item_id": "item_053",
+    "restaurant_id": "rest_123",
+    "name": "Gajar Ka Halwa",
+    "description": "Slow-cooked grated carrot dessert with milk, ghee, sugar and dry fruits",
+    "category": "Desserts",
+    "cuisine": "Indian Sweets",
+    "price_inr": 110,
+    "prep_time_minutes": 35,
+    "calories": 380,
+    "allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "dietary_tags": [
+      "veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "sweet",
+      "creamy",
+      "aromatic"
+    ],
+    "ingredients": [
+      "grated carrot",
+      "full cream milk",
+      "ghee",
+      "sugar",
+      "cardamom",
+      "cashews",
+      "raisins",
+      "almonds"
+    ],
+    "spice_level": 0,
+    "available": true,
+    "popular_rank": 3,
+    "image_url": "https://example.com/images/gajar-ka-halwa.jpg"
+  },
+  {
+    "item_id": "item_054",
+    "restaurant_id": "rest_123",
+    "name": "Jalebi",
+    "description": "Crispy batter spirals deep-fried and soaked in warm sugar syrup, 6 pieces",
+    "category": "Desserts",
+    "cuisine": "Indian Sweets",
+    "price_inr": 60,
+    "prep_time_minutes": 15,
+    "calories": 290,
+    "allergens": [
+      "gluten"
+    ],
+    "dietary_tags": [
+      "veg"
+    ],
+    "taste_profile": [
+      "sweet",
+      "crispy",
+      "tangy"
+    ],
+    "ingredients": [
+      "maida",
+      "curd",
+      "sugar syrup",
+      "saffron",
+      "food colour"
+    ],
+    "spice_level": 0,
+    "available": true,
+    "popular_rank": 4,
+    "image_url": "https://example.com/images/jalebi.jpg"
+  },
+  {
+    "item_id": "item_055",
+    "restaurant_id": "rest_123",
+    "name": "Kulfi",
+    "description": "Traditional Indian ice cream, malai and pistachio flavour, 2 sticks",
+    "category": "Desserts",
+    "cuisine": "Indian Sweets",
+    "price_inr": 70,
+    "prep_time_minutes": 0,
+    "calories": 220,
+    "allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "dietary_tags": [
+      "veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "sweet",
+      "creamy",
+      "aromatic"
+    ],
+    "ingredients": [
+      "full cream milk",
+      "sugar",
+      "cardamom",
+      "pistachio",
+      "saffron",
+      "rose water"
+    ],
+    "spice_level": 0,
+    "available": true,
+    "popular_rank": 5,
+    "image_url": "https://example.com/images/kulfi.jpg"
+  },
+  {
+    "item_id": "item_056",
+    "restaurant_id": "rest_123",
+    "name": "Kheer",
+    "description": "Creamy rice pudding slow-cooked with milk, sugar and cardamom, garnished with dry fruits",
+    "category": "Desserts",
+    "cuisine": "Indian Sweets",
+    "price_inr": 90,
+    "prep_time_minutes": 40,
+    "calories": 310,
+    "allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "dietary_tags": [
+      "veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "sweet",
+      "creamy",
+      "aromatic"
+    ],
+    "ingredients": [
+      "rice",
+      "full cream milk",
+      "sugar",
+      "cardamom",
+      "saffron",
+      "cashews",
+      "raisins",
+      "almonds"
+    ],
+    "spice_level": 0,
+    "available": true,
+    "popular_rank": 6,
+    "image_url": "https://example.com/images/kheer.jpg"
+  },
+  {
+    "item_id": "item_057",
+    "restaurant_id": "rest_123",
+    "name": "Falooda",
+    "description": "Cooling dessert drink with rose syrup, basil seeds, vermicelli, milk and kulfi",
+    "category": "Desserts",
+    "cuisine": "Indian Sweets",
+    "price_inr": 130,
+    "prep_time_minutes": 10,
+    "calories": 380,
+    "allergens": [
+      "dairy",
+      "gluten",
+      "nuts"
+    ],
+    "dietary_tags": [
+      "veg"
+    ],
+    "taste_profile": [
+      "sweet",
+      "creamy",
+      "aromatic"
+    ],
+    "ingredients": [
+      "rose syrup",
+      "basil seeds",
+      "vermicelli",
+      "full cream milk",
+      "kulfi",
+      "tutti frutti",
+      "ice cream"
+    ],
+    "spice_level": 0,
+    "available": true,
+    "popular_rank": 7,
+    "image_url": "https://example.com/images/falooda.jpg"
+  },
+  {
+    "item_id": "item_058",
+    "restaurant_id": "rest_123",
+    "name": "Mango Lassi",
+    "description": "Chilled yogurt drink blended with Alphonso mango pulp and cardamom",
+    "category": "Beverages",
+    "cuisine": "Indian Beverages",
+    "price_inr": 90,
+    "prep_time_minutes": 5,
+    "calories": 220,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "sweet",
+      "creamy",
+      "fruity"
+    ],
+    "ingredients": [
+      "yogurt",
+      "mango pulp",
+      "sugar",
+      "cardamom",
+      "milk",
+      "ice"
+    ],
+    "spice_level": 0,
+    "available": true,
+    "popular_rank": 1,
+    "image_url": "https://example.com/images/mango-lassi.jpg"
+  },
+  {
+    "item_id": "item_059",
+    "restaurant_id": "rest_123",
+    "name": "Masala Chai",
+    "description": "Spiced Indian tea brewed with ginger, cardamom, cinnamon and full cream milk",
+    "category": "Beverages",
+    "cuisine": "Indian Beverages",
+    "price_inr": 30,
+    "prep_time_minutes": 8,
+    "calories": 90,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "spicy",
+      "sweet",
+      "aromatic"
+    ],
+    "ingredients": [
+      "tea leaves",
+      "milk",
+      "ginger",
+      "cardamom",
+      "cinnamon",
+      "cloves",
+      "sugar"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 2,
+    "image_url": "https://example.com/images/masala-chai.jpg"
+  },
+  {
+    "item_id": "item_060",
+    "restaurant_id": "rest_123",
+    "name": "Cutting Chai",
+    "description": "Half-glass strong Mumbai-style tea with extra ginger and minimal sugar",
+    "category": "Beverages",
+    "cuisine": "Indian Beverages",
+    "price_inr": 20,
+    "prep_time_minutes": 5,
+    "calories": 50,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "bitter",
+      "spicy",
+      "strong"
+    ],
+    "ingredients": [
+      "tea leaves",
+      "milk",
+      "ginger",
+      "sugar"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 4,
+    "image_url": "https://example.com/images/cutting-chai.jpg"
+  },
+  {
+    "item_id": "item_061",
+    "restaurant_id": "rest_123",
+    "name": "Sweet Lassi",
+    "description": "Thick chilled yogurt drink sweetened with sugar and flavoured with cardamom",
+    "category": "Beverages",
+    "cuisine": "Indian Beverages",
+    "price_inr": 70,
+    "prep_time_minutes": 5,
+    "calories": 200,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "sweet",
+      "creamy",
+      "chilled"
+    ],
+    "ingredients": [
+      "yogurt",
+      "sugar",
+      "cardamom",
+      "milk",
+      "cream",
+      "ice"
+    ],
+    "spice_level": 0,
+    "available": true,
+    "popular_rank": 3,
+    "image_url": "https://example.com/images/sweet-lassi.jpg"
+  },
+  {
+    "item_id": "item_062",
+    "restaurant_id": "rest_123",
+    "name": "Nimbu Pani",
+    "description": "Fresh lime juice with black salt, roasted cumin and mint, served chilled",
+    "category": "Beverages",
+    "cuisine": "Indian Beverages",
+    "price_inr": 30,
+    "prep_time_minutes": 3,
+    "calories": 60,
+    "allergens": [],
+    "dietary_tags": [
+      "veg",
+      "vegan",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "tangy",
+      "salty",
+      "refreshing"
+    ],
+    "ingredients": [
+      "lemon juice",
+      "black salt",
+      "sugar",
+      "roasted cumin",
+      "mint",
+      "water",
+      "ice"
+    ],
+    "spice_level": 0,
+    "available": true,
+    "popular_rank": 5,
+    "image_url": "https://example.com/images/nimbu-pani.jpg"
+  },
+  {
+    "item_id": "item_063",
+    "restaurant_id": "rest_123",
+    "name": "Thandai",
+    "description": "Chilled milk drink with almonds, fennel, rose petals and cooling spices",
+    "category": "Beverages",
+    "cuisine": "Indian Beverages",
+    "price_inr": 90,
+    "prep_time_minutes": 5,
+    "calories": 250,
+    "allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "dietary_tags": [
+      "veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "sweet",
+      "creamy",
+      "aromatic"
+    ],
+    "ingredients": [
+      "milk",
+      "almonds",
+      "fennel",
+      "rose petals",
+      "melon seeds",
+      "black pepper",
+      "saffron",
+      "sugar"
+    ],
+    "spice_level": 0,
+    "available": true,
+    "popular_rank": 7,
+    "image_url": "https://example.com/images/thandai.jpg"
+  },
+  {
+    "item_id": "item_064",
+    "restaurant_id": "rest_123",
+    "name": "Jaljeera",
+    "description": "Tangy cumin-mint digestive drink with black salt and tamarind",
+    "category": "Beverages",
+    "cuisine": "Indian Beverages",
+    "price_inr": 30,
+    "prep_time_minutes": 3,
+    "calories": 40,
+    "allergens": [],
+    "dietary_tags": [
+      "veg",
+      "vegan",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "tangy",
+      "spicy",
+      "refreshing"
+    ],
+    "ingredients": [
+      "cumin",
+      "mint",
+      "tamarind",
+      "black salt",
+      "lemon",
+      "coriander",
+      "water",
+      "ice"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 8,
+    "image_url": "https://example.com/images/jaljeera.jpg"
+  },
+  {
+    "item_id": "item_065",
+    "restaurant_id": "rest_123",
+    "name": "Chaas",
+    "description": "Thin spiced buttermilk with roasted cumin, curry leaves and green chilli",
+    "category": "Beverages",
+    "cuisine": "Indian Beverages",
+    "price_inr": 30,
+    "prep_time_minutes": 3,
+    "calories": 50,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "veg",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "tangy",
+      "savory",
+      "mild"
+    ],
+    "ingredients": [
+      "curd",
+      "water",
+      "roasted cumin",
+      "curry leaves",
+      "green chilli",
+      "coriander",
+      "black salt"
+    ],
+    "spice_level": 0,
+    "available": true,
+    "popular_rank": 6,
+    "image_url": "https://example.com/images/chaas.jpg"
+  },
+  {
+    "item_id": "item_066",
+    "restaurant_id": "rest_123",
+    "name": "Jain Pav Bhaji",
+    "description": "Pav bhaji made without onion, garlic and root vegetables, Jain certified",
+    "category": "Jain Special",
+    "cuisine": "Jain",
+    "price_inr": 110,
+    "prep_time_minutes": 15,
+    "calories": 380,
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "dietary_tags": [
+      "veg",
+      "jain"
+    ],
+    "taste_profile": [
+      "spicy",
+      "savory",
+      "buttery"
+    ],
+    "ingredients": [
+      "tomato",
+      "capsicum",
+      "green peas",
+      "pav bhaji masala",
+      "butter",
+      "pav",
+      "lemon",
+      "coriander"
+    ],
+    "spice_level": 2,
+    "available": true,
+    "popular_rank": 2,
+    "image_url": "https://example.com/images/jain-pav-bhaji.jpg"
+  },
+  {
+    "item_id": "item_067",
+    "restaurant_id": "rest_123",
+    "name": "Jain Dal Tadka",
+    "description": "Yellow lentils tempered without onion and garlic, with cumin and hing",
+    "category": "Jain Special",
+    "cuisine": "Jain",
+    "price_inr": 130,
+    "prep_time_minutes": 15,
+    "calories": 290,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "veg",
+      "jain",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "savory",
+      "mild",
+      "smoky"
+    ],
+    "ingredients": [
+      "toor dal",
+      "ghee",
+      "cumin",
+      "hing",
+      "turmeric",
+      "dried red chilli",
+      "tomato"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 3,
+    "image_url": "https://example.com/images/jain-dal-tadka.jpg"
+  },
+  {
+    "item_id": "item_068",
+    "restaurant_id": "rest_123",
+    "name": "Jain Paneer Tikka",
+    "description": "Marinated paneer grilled with capsicum, strictly without onion or garlic",
+    "category": "Jain Special",
+    "cuisine": "Jain",
+    "price_inr": 220,
+    "prep_time_minutes": 18,
+    "calories": 310,
+    "allergens": [
+      "dairy"
+    ],
+    "dietary_tags": [
+      "veg",
+      "jain",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "smoky",
+      "spicy",
+      "savory"
+    ],
+    "ingredients": [
+      "paneer",
+      "capsicum",
+      "yogurt",
+      "tikka masala",
+      "turmeric",
+      "kashmiri chilli"
+    ],
+    "spice_level": 2,
+    "available": true,
+    "popular_rank": 1,
+    "image_url": "https://example.com/images/jain-paneer-tikka.jpg"
+  },
+  {
+    "item_id": "item_069",
+    "restaurant_id": "rest_123",
+    "name": "Jain Kachori",
+    "description": "Crispy puri stuffed with spiced lentil filling, without onion and garlic",
+    "category": "Jain Special",
+    "cuisine": "Jain",
+    "price_inr": 80,
+    "prep_time_minutes": 15,
+    "calories": 310,
+    "allergens": [
+      "gluten"
+    ],
+    "dietary_tags": [
+      "veg",
+      "jain",
+      "vegan"
+    ],
+    "taste_profile": [
+      "crispy",
+      "spicy",
+      "savory"
+    ],
+    "ingredients": [
+      "maida",
+      "urad dal",
+      "fennel",
+      "coriander seeds",
+      "dry ginger",
+      "hing"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 4,
+    "image_url": "https://example.com/images/jain-kachori.jpg"
+  },
+  {
+    "item_id": "item_070",
+    "restaurant_id": "rest_123",
+    "name": "Poha",
+    "description": "Flattened rice with mustard, curry leaves, onion, turmeric and lemon, light morning staple",
+    "category": "Breakfast",
+    "cuisine": "Indian Breakfast",
+    "price_inr": 70,
+    "prep_time_minutes": 10,
+    "calories": 260,
+    "allergens": [],
+    "dietary_tags": [
+      "veg",
+      "vegan",
+      "gluten_free"
+    ],
+    "taste_profile": [
+      "savory",
+      "tangy",
+      "mild"
+    ],
+    "ingredients": [
+      "flattened rice",
+      "onion",
+      "mustard seeds",
+      "curry leaves",
+      "turmeric",
+      "lemon",
+      "coriander",
+      "peanuts"
+    ],
+    "spice_level": 0,
+    "available": true,
+    "popular_rank": 1,
+    "image_url": "https://example.com/images/poha.jpg"
+  },
+  {
+    "item_id": "item_071",
+    "restaurant_id": "rest_123",
+    "name": "Sabudana Khichdi",
+    "description": "Fasting-friendly tapioca pearls with peanuts, green chilli and cumin",
+    "category": "Breakfast",
+    "cuisine": "Indian Breakfast",
+    "price_inr": 90,
+    "prep_time_minutes": 15,
+    "calories": 340,
+    "allergens": [
+      "nuts"
+    ],
+    "dietary_tags": [
+      "veg",
+      "vegan",
+      "gluten_free",
+      "vrat"
+    ],
+    "taste_profile": [
+      "savory",
+      "mild",
+      "crispy"
+    ],
+    "ingredients": [
+      "sabudana",
+      "peanuts",
+      "green chilli",
+      "cumin",
+      "sendha namak",
+      "coriander",
+      "lemon"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 4,
+    "image_url": "https://example.com/images/sabudana-khichdi.jpg"
+  },
+  {
+    "item_id": "item_072",
+    "restaurant_id": "rest_123",
+    "name": "Bread Omelette",
+    "description": "Fluffy eggs with onion, tomato and green chilli, served with buttered bread slices",
+    "category": "Breakfast",
+    "cuisine": "Indian Breakfast",
+    "price_inr": 80,
+    "prep_time_minutes": 10,
+    "calories": 380,
+    "allergens": [
+      "eggs",
+      "gluten",
+      "dairy"
+    ],
+    "dietary_tags": [
+      "eggetarian"
+    ],
+    "taste_profile": [
+      "savory",
+      "spicy",
+      "soft"
+    ],
+    "ingredients": [
+      "eggs",
+      "onion",
+      "tomato",
+      "green chilli",
+      "coriander",
+      "butter",
+      "bread",
+      "pepper"
+    ],
+    "spice_level": 2,
+    "available": true,
+    "popular_rank": 3,
+    "image_url": "https://example.com/images/bread-omelette.jpg"
+  },
+  {
+    "item_id": "item_073",
+    "restaurant_id": "rest_123",
+    "name": "Upma",
+    "description": "Roasted semolina porridge with vegetables, mustard and curry leaves",
+    "category": "Breakfast",
+    "cuisine": "Indian Breakfast",
+    "price_inr": 70,
+    "prep_time_minutes": 12,
+    "calories": 280,
+    "allergens": [
+      "gluten"
+    ],
+    "dietary_tags": [
+      "veg",
+      "vegan"
+    ],
+    "taste_profile": [
+      "savory",
+      "mild",
+      "soft"
+    ],
+    "ingredients": [
+      "semolina",
+      "onion",
+      "mustard seeds",
+      "curry leaves",
+      "green chilli",
+      "ginger",
+      "vegetables",
+      "oil"
+    ],
+    "spice_level": 0,
+    "available": true,
+    "popular_rank": 2,
+    "image_url": "https://example.com/images/upma.jpg"
+  },
+  {
+    "item_id": "item_074",
+    "restaurant_id": "rest_123",
+    "name": "Rava Idli",
+    "description": "Quick semolina idli with curd and eno, topped with cashews and mustard tadka",
+    "category": "Breakfast",
+    "cuisine": "Indian Breakfast",
+    "price_inr": 80,
+    "prep_time_minutes": 15,
+    "calories": 240,
+    "allergens": [
+      "gluten",
+      "dairy",
+      "nuts"
+    ],
+    "dietary_tags": [
+      "veg"
+    ],
+    "taste_profile": [
+      "savory",
+      "soft",
+      "mild"
+    ],
+    "ingredients": [
+      "semolina",
+      "curd",
+      "eno",
+      "cashews",
+      "mustard seeds",
+      "curry leaves",
+      "carrot",
+      "coriander"
+    ],
+    "spice_level": 0,
+    "available": true,
+    "popular_rank": 5,
+    "image_url": "https://example.com/images/rava-idli.jpg"
+  },
+  {
+    "item_id": "item_075",
+    "restaurant_id": "rest_123",
+    "name": "Puri Bhaji",
+    "description": "Deep-fried puffed wheat bread with spiced potato curry, a classic Indian breakfast",
+    "category": "Breakfast",
+    "cuisine": "Indian Breakfast",
+    "price_inr": 90,
+    "prep_time_minutes": 15,
+    "calories": 460,
+    "allergens": [
+      "gluten"
+    ],
+    "dietary_tags": [
+      "veg",
+      "vegan"
+    ],
+    "taste_profile": [
+      "savory",
+      "spicy",
+      "soft"
+    ],
+    "ingredients": [
+      "whole wheat flour",
+      "potato",
+      "onion",
+      "tomato",
+      "turmeric",
+      "cumin",
+      "coriander"
+    ],
+    "spice_level": 1,
+    "available": true,
+    "popular_rank": 6,
+    "image_url": "https://example.com/images/puri-bhaji.jpg"
+  }
+]

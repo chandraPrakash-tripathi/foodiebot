@@ -1,0 +1,37 @@
+venv/
+docs/
+
+env/
+
+# Trained ML models (too large for GitHub)
+**/model_intent/
+**/model_ner/
+**/faiss_index.bin
+**/menu_metadata.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Logs
+logs/
+*.log
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Ollama models (on D drive anyway)
+ollama_models/
+
+# Large data files (optional — remove if you want data on GitHub)
+# dataset/
